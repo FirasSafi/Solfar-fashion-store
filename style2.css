@@ -1,0 +1,158 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+  text-decoration: none;
+  transition: .2s linear;
+}
+
+html{
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+
+body{
+  background-color:rgb(255, 243, 243);
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.but:hover{
+  background-color: #f0919f;
+  border: 5px solid #f0919f;
+}
+
+
+.contact {
+  padding: 80px 9% 50px;
+  background-color: rgb(255, 243, 243);
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.contact-info, .contact-form {
+  flex: 1;
+  background-color: white;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+}
+
+.contact-info h3 {
+  font-size: 28px;
+  color: #0a0a0a;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  font-size: 16px;
+  color: #f0919f;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.info-item {
+  display: flex;
+  margin-bottom: 25px;
+}
+
+.info-item i {
+  font-size: 20px;
+  color: #f8057a;
+  margin-right: 15px;
+  margin-top: 5px;
+}
+
+.info-item h4 {
+  font-size: 18px;
+  color: #0a0a0a;
+  margin-bottom: 5px;
+}
+
+.info-item p {
+  font-size: 16px;
+  color: #f0919f;
+  margin: 0;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #f0919f;
+  color: white;
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.social-links a:hover {
+  background-color: #f8057a;
+  transform: scale(1.1);
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  gap: 15px;
+}
+
+.input-group input {
+  flex: 1;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 15px;
+  border: 1px solid #f0919f;
+  border-radius: 10px;
+  font-size: 16px;
+  font-family: "Work Sans", sans-serif;
+  background-color: rgb(255, 243, 243);
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+  border-color: #f8057a;
+}
+
+.contact-form .but {
+  align-self: flex-start;
+  padding: 15px 40px;
+  margin-top: 10px;
+  cursor: pointer;
+  background-color: #f0919f;
+  border-radius: 10px;
+}
+
+.heading{
+    font-size: 50px;
+    text-align: center;
+}
+
+#span-products{
+    color: #f8057a;
+}
+
+
