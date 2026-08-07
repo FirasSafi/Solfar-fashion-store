@@ -1,0 +1,122 @@
+        *{
+          text-decoration: none;
+        }
+        body {
+            background-color: rgb(255, 243, 243);
+            font-family: "Work Sans", sans-serif;
+        }
+.images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.image{
+  border: solid white;
+  border-width: 10px 10px 30px 10px;
+  border-radius: 25px;
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.5);
+  position: relative;
+  overflow: hidden;
+  margin: 30px 20px;
+}
+
+.image img{
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.icon{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  text-align: center;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.icon a{
+  color: #f0919f;
+  background-color: white;
+  font-size: 20px;
+  padding: 5px;
+}
+
+.icon a:hover {
+  color: #f8057a;
+  transform: scale(1.1);
+}
+
+.icon .discount{
+  background-color: #f0919f;
+  margin-top: 0;
+  color: rgb(255, 243, 243);
+  border-radius: 5px;
+}
+
+.icon .price{
+    background-color: #f0919f;
+  font-size: 20px;
+  color: rgb(255, 243, 243);
+  text-align: center;
+  border-radius: 5px;
+}
+
+.old-price{
+  text-decoration: line-through #f8057a 2px;
+}
+.kids{
+  color: #f0919f;
+  text-align: center;
+}
+#f{
+  color: rgb(156, 193, 248);
+}
+.mmm{
+  text-decoration: line-through red 2px;
+}
+.icon a{
+  color: black;
+  background-color: white;
+  font-size: 20px;
+  padding: 5px;
+}
+
+.icon a:hover {
+  color: #f8057a;
+  transform: scale(1.1);
+}
+
+.icon .discount{
+  background-color : rgb(156, 193, 248);
+  font-size: 20px;
+  padding: 0px 5px 0px 5px;
+  color: rgb(255, 243, 243);
+  border-radius: 5px;
+}
+
+.w{
+  color: #f8057a;
+}
+#s{
+  color: black;
+}
+
+.icon .ww{
+  background-color: #f0919f;
+}
+
+.icon .mm{
+  background-color: rgb(87, 49, 3);
+}
+
+.m{
+  color: rgb(87, 49, 3);
+}
